@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Diego López
 
-<!--
-**diego-lopez-r/diego-lopez-r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Robotics and Digital Systems Engineer from Tecnológico de Monterrey, focused on embedded systems and robotics. Exchange student at Sungkyunkwan University, South Korea.
 
-Here are some ideas to get you started:
+## Tools
+Python · C/C++ · STM32 · ESP32 · Arduino · FreeRTOS · ROS 2 · OpenCV · MATLAB/Simulink · CAN · SPI · PWM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+- **Autonomous forklift** (team): ArUco detection, voice commands and YOLO logo detection in ROS 2.
+- **[Sprayer control system](https://github.com/fectec/JohnDeereSprayerControlSystem)** (team): system identification and digital PID on STM32.
+
+## Languages
+Spanish (native) · English (TOEFL iBT 103)
